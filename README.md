@@ -14,6 +14,7 @@ Defines a data structure to store information about each link. It includes the U
 - **addLink**(string calldata url, string calldata linkId, uint256 fee): Allows a user to add or update a link. It checks if the link already exists and if the user is the owner. It also ensures that the fee is either zero or greater than or equal to the commission. 
 - **payLink**(string calldata linkId) public payable: Allows a user to pay for access to a link. It checks if the link exists, if the user already has access, and if the payment sent (msg.value) is sufficient. If the conditions are met, it grants access (hasAccess[linkId][msg.sender] = true) and transfers the paid amount (minus the commission) to the link owner.
 - **getLink**(string calldata linkId) public view returns (Link memory): This function allows anyone to call and retrieve the link information. If the link is free (fee == 0), it directly returns the URL. If it is paid, it first checks if the user calling the function already has access. If not, it returns the Link object with the url field empty, protecting the information.
+
 - **withdraw()**: A function exclusive to the contract admin. It allows them to withdraw all accumulated commissions in the contract to their wallet.
 
 ## Technical Explanation
