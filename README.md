@@ -6,7 +6,7 @@ The contract is written in Solidity, a programming language for smart contracts 
 
 
 
-Ima   gine LinkShield as a digital doorman. You can register a link (such as to a file, video, or website) and set a price for it. Anyone who wants to access your link must pay that fee. The contract acts as an intermediary: it receives the payment from the interested party, ensures that the person pays the correct price, and then grants them permission to view the link. You, as the owner, receive the payment money, minus a small commission that the doorman (the contract) charges for its service.
+Ima    gine LinkShield as a digital doorman. You can register a link (such as to a file, video, or website) and set a price for it. Anyone who wants to access your link must pay that fee. The contract acts as an intermediary: it receives the payment from the interested party, ensures that the person pays the correct price, and then grants them permission to view the link. You, as the owner, receive the payment money, minus a small commission that the doorman (the contract) charges for its service.
 
 ## Data Structures and Variablesstruct Link
 
